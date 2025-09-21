@@ -1,0 +1,48 @@
+.container {
+  display: flex;
+  background-color: var(--color-bg);
+  flex-direction: column;
+  gap: 0.5rem;
+  border: 1px solid var(--color-3);
+  border-radius: 0.5rem;
+  padding: 0.25rem 0.5rem;
+  max-width: 400px;
+  width: 100%;
+  box-shadow:
+    0 4px 6px -1px rgb(0 0 0 / 0.1),
+    0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+.container .subtitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-1);
+}
+
+.container .user {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.user .user-image {
+  border-radius: 50%;
+  width: 5rem;
+  aspect-ratio: 1/1;
+  border: 2px solid var(--color-4);
+}
+
+.user .profile {
+  display: block;
+  color: var(--color-1);
+}
+
+.user .profile span {
+  font-weight: 500;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.user .profile p {
+  line-height: 1.5;
+  font-size: 0.75rem;
+}

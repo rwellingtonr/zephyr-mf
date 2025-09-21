@@ -1,0 +1,24 @@
+:root {
+  --color-1: #3b3936;
+  --color-2: #b2bebf;
+  --color-3: #486966;
+  --color-4: #889c9b;
+  --color-bg: #fafafa;
+
+  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}

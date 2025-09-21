@@ -1,4 +1,4 @@
-# Zypher MF
+# Zepher MF
 
 Project to create a multi-framework application using RSPack.
 

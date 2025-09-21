@@ -1,0 +1,13 @@
+{
+  "name": "zypher-mf",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "pnpm --filter=./remote dev && pnpm --filter=./host dev",
+    "build": "pnpm --filter=./remote build && pnpm --filter=./host build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
